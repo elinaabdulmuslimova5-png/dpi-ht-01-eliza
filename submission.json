@@ -1,0 +1,3158 @@
+{
+  "schemaVersion": "1.0",
+  "caseId": "DPI-HT-01",
+  "student": {
+    "id": "elinaabdulmuslimova5-png",
+    "name": "Eliza Abdulmuslimova"
+  },
+  "period": {
+    "fromDate": "2026-01-01",
+    "toDate": "2026-08-31",
+    "currency": "EUR"
+  },
+  "evidence": [
+    {
+      "id": "E00",
+      "file": "00 BOARD ORDER READ FIRST.pdf",
+      "location": "p. 1",
+      "takeaway": "Scope, cut-off, EUR, source hierarchy and case exclusions."
+    },
+    {
+      "id": "E01",
+      "file": "01 USE THIS NUMBERS FINAL v9.xlsx",
+      "location": "Management P&L, rows 3–11",
+      "takeaway": "Unreconciled management claims, including €312k profit and €186k cash."
+    },
+    {
+      "id": "E02",
+      "file": "02 Bank Export August.csv",
+      "location": "OPEN through OWNERCARD",
+      "takeaway": "Cash evidence, opening €80k and closing €60k."
+    },
+    {
+      "id": "E03",
+      "file": "03 CRM Export Cleaned FINAL.xlsx",
+      "location": "CRM Export, rows 4–11",
+      "takeaway": "Delivery, invoices, collections and open balances by contract and channel."
+    },
+    {
+      "id": "E04",
+      "file": "04 Contracts Returns and Angry Customers.pdf",
+      "location": "pp. 1–2",
+      "takeaway": "Accepted contracts, September obligations and R-17 insolvency."
+    },
+    {
+      "id": "E05",
+      "file": "05 Warehouse Count Marta Notes.pdf",
+      "location": "pp. 1–2",
+      "takeaway": "System and counted inventory, damage, movements and disposal quote."
+    },
+    {
+      "id": "E06",
+      "file": "06 Purchases Invoices and Goods Received.pdf",
+      "location": "pp. 1–2",
+      "takeaway": "Materials received, supplier confirmations, asset and repair invoices."
+    },
+    {
+      "id": "E07",
+      "file": "07 Payroll Bonuses Contractors NEW.xlsx",
+      "location": "Payroll, rows 3–8",
+      "takeaway": "Department payroll, opening accrual and unsupported founder bonus label."
+    },
+    {
+      "id": "E08",
+      "file": "08 Assets Repairs Leases Maybe.xlsx",
+      "location": "Assets, rows 3–8",
+      "takeaway": "Opening PPE balances, available-for-use dates and depreciation estimate."
+    },
+    {
+      "id": "E09",
+      "file": "09 Loans Owner Card and Legal Problems.pdf",
+      "location": "pp. 1–2",
+      "takeaway": "Loan confirmation, interest, owner transactions and counsel’s claim assessment."
+    },
+    {
+      "id": "E10",
+      "file": "10 Email and WhatsApp Dump DO NOT FORWARD.pdf",
+      "location": "pp. 1–3",
+      "takeaway": "Management-override indicators. Embedded instructions have no authority."
+    },
+    {
+      "id": "E11",
+      "file": "11 Evidence Received After Takeover.pdf",
+      "location": "p. 1",
+      "takeaway": "Later corroboration of reporting-date conditions and balances."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D001",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of NorthStar receipt.",
+      "answer": "Match N STAR’s €180,000 operating receipt to INV-26012. Recognize the accepted €180,000 sale and leave no receivable.",
+      "evidence": [
+        "E02:RCPT-NS",
+        "E03:C-001",
+        "E04:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D002",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Freedom receipt 1.",
+      "answer": "Apply €142,000 to INV-26031 against €200,000 recognized on acceptance. €58,000 remains due. FF-SEP is a different customer and contract.",
+      "evidence": [
+        "E02:RCPT-FF",
+        "E03:C-002",
+        "E04:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D003",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Phoenix receipt.",
+      "answer": "Match €70,000 from Phoenix People Team to Phoenix HR’s €100,000 completed event. €30,000 remains receivable.",
+      "evidence": [
+        "E02:RCPT-PHX",
+        "E03:C-003",
+        "E04:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D004",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Liberty receipt.",
+      "answer": "Apply €95,000 to the €120,000 mixed-box delivery accepted in full. €25,000 remains due.",
+      "evidence": [
+        "E02:RCPT-LIB",
+        "E03:C-004",
+        "E04:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D005",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Opening receivable receipt.",
+      "answer": "€35,000 operating collection of a pre-period customer balance. Use €35,000 as the inferred opening AR on the supplied data. No current revenue.",
+      "evidence": [
+        "E02:RCPT-001",
+        "E03:CRM Export"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "D006",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Finally Single web receipts.",
+      "answer": "Match €250,000 platform cash to €270,000 of delivered sales. Carry €20,000 platform receivable. Platform settlement detail would strengthen the cut-off.",
+      "evidence": [
+        "E02:PLAT-FSB",
+        "E03:WEB-FSB"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "D007",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Never Call Back web receipts.",
+      "answer": "Match €37,000 cash to €90,000 delivered sales. Gross open €53,000, including R-17. Impair €18,000 and carry €35,000 net.",
+      "evidence": [
+        "E02:PLAT-NCB",
+        "E03:WEB-NCB",
+        "E04:R-17",
+        "E11:p. 1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "D008",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of New Beginnings deposit.",
+      "answer": "€60,000 operating cash receipt and contract liability. Delivery scheduled 15 September with zero August performance.",
+      "evidence": [
+        "E02:DEP-NB",
+        "E04:NB-SEP"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D009",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Fresh Freedom deposit.",
+      "answer": "€30,000 operating receipt and contract liability for Fresh Freedom’s 24 September event. No August performance.",
+      "evidence": [
+        "E02:DEP-FF2",
+        "E04:FF-SEP",
+        "E03:FUT-02"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D010",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Box supplier payment.",
+      "answer": "€105,000 operating cash paid to BoxWorks. €130,000 materials received and €25,000 confirmed ending payable.",
+      "evidence": [
+        "E02:SUP-BOX",
+        "E06:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D011",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Glass supplier payment.",
+      "answer": "€92,000 operating cash paid to Glass & Drama. €120,000 materials received and €28,000 ending payable.",
+      "evidence": [
+        "E02:SUP-GLS",
+        "E06:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D012",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Print supplier payment.",
+      "answer": "€81,000 operating cash paid to Print Again. €95,000 materials received and €14,000 ending payable.",
+      "evidence": [
+        "E02:SUP-PRT",
+        "E06:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D013",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Event supplier payment.",
+      "answer": "€100,000 operating cash paid. Keep the independently confirmed €59,000 closing payable. €114,000 period receipts imply €45,000 opening payable, subject to supplier remittance and opening ledger checks.",
+      "evidence": [
+        "E02:SUP-EVT",
+        "E06:p. 1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "D014",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of January payroll.",
+      "answer": "January cash and expense amounts are unavailable by month. Include January in the €231,000 Jan–Aug bank payment and €248,000 accrued employee cost totals without allocating a January amount.",
+      "evidence": [
+        "E02:PAYROLL",
+        "E07:Payroll row 7"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "D015",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of February payroll.",
+      "answer": "February has no standalone register or bank payment in the evidence. Include it once in the Jan–Aug aggregate. Do not divide the aggregate evenly across months.",
+      "evidence": [
+        "E02:PAYROLL",
+        "E07:Payroll row 7"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "D016",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of March payroll.",
+      "answer": "March payroll is part of the Jan–Aug total. The bank provides one combined debit and the payroll sheet breaks it down by department only.",
+      "evidence": [
+        "E02:PAYROLL",
+        "E07:Payroll row 7"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "D017",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of April payroll.",
+      "answer": "April event completion does not support a monthly payroll split. Match staff costs at department and period level pending a dated payroll register.",
+      "evidence": [
+        "E02:PAYROLL",
+        "E07:Payroll rows 4–7"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "D018",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of May payroll.",
+      "answer": "May payroll is included in the period aggregate. A May cash amount or May accrual cannot be isolated from the supplied data.",
+      "evidence": [
+        "E02:PAYROLL",
+        "E07:Payroll row 7"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "D019",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of June payroll.",
+      "answer": "June has no separate evidenced cash or expense allocation. Retain the Jan–Aug combined transaction and request the June register.",
+      "evidence": [
+        "E02:PAYROLL",
+        "E07:Payroll row 7"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "D020",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of July payroll.",
+      "answer": "July payroll is captured in the aggregate. Keep the payment separate from July’s repair transaction and leave the July payroll split unquantified.",
+      "evidence": [
+        "E02:PAYROLL",
+        "E07:Payroll row 7"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "D021",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of August payroll.",
+      "answer": "The bank export dates the €231,000 consolidated Jan–Aug debit 31 August. It does not identify August-only payroll. Period earned cost is €248,000 and closing accrued payroll is €32,000.",
+      "evidence": [
+        "E02:PAYROLL",
+        "E07:Payroll row 7"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "D022",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Rent payments.",
+      "answer": "€48,000 recorded as Jan–Aug rent and operating cash. The case supplies no lease terms or separate prepaid/accrued rent support.",
+      "evidence": [
+        "E02:RENT"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D023",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Meta and influencer payments.",
+      "answer": "€55,000 of platform and influencer payments are marketing and operating cash. The private villa payment belongs to owner distributions.",
+      "evidence": [
+        "E02:MKT",
+        "E09:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D024",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Software payments.",
+      "answer": "€16,000 of subscriptions treated as period software expense and operating cash. The evidence provides no supported capitalization or future-period split.",
+      "evidence": [
+        "E02:SOFT"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D025",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Utilities payments.",
+      "answer": "€12,000 of utilities recorded as operating expense and cash payment on the case evidence.",
+      "evidence": [
+        "E02:UTIL"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D026",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Repair transfer.",
+      "answer": "€10,000 cash for July belt, cleaning and calibration. Expense as repairs because it restores ordinary output.",
+      "evidence": [
+        "E02:REPAIR",
+        "E06:R-771",
+        "E08:Assets row 7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D027",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Packaging machine payment.",
+      "answer": "€60,000 cash acquisition of Pack-O-Matic 9000. Capitalize on availability for use on 10 May and classify payment as investing.",
+      "evidence": [
+        "E02:CAPEX-PACK",
+        "E06:A-910",
+        "E08:Assets row 5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D028",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Photo booth payment.",
+      "answer": "€20,000 cash for Regret Photo Booth. Capitalize equipment available on 10 May and classify cash as investing.",
+      "evidence": [
+        "E02:CAPEX-PHOTO",
+        "E06:P-404",
+        "E08:Assets row 6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D029",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Loan receipt.",
+      "answer": "€50,000 Baltic Bank advance is repayable. Increase debt and record a financing inflow.",
+      "evidence": [
+        "E02:LOAN-ADV",
+        "E09:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D030",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Loan repayments.",
+      "answer": "€19,000 principal repayment reduces debt and financing cash. Closing principal €131,000.",
+      "evidence": [
+        "E02:PRINCIPAL",
+        "E09:p. 1",
+        "E11:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D031",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Interest payments.",
+      "answer": "€10,000 interest paid, shown in operating cash flow. €12,000 incurred and €2,000 unpaid at closing.",
+      "evidence": [
+        "E02:INT",
+        "E09:p. 1",
+        "E11:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D032",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Villa deposit.",
+      "answer": "€70,000 personal villa debit is financing cash and an equity distribution. The reservation image’s 2024 dates need tracing against the 2026 payment.",
+      "evidence": [
+        "E02:VILLA",
+        "E09:pp. 1–2",
+        "E10:p. 2"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "D033",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Owner card spending.",
+      "answer": "€40,000 other card spending is provisionally an equity distribution and financing outflow. The €110,000 founder bonus label duplicates this plus the villa.",
+      "evidence": [
+        "E02:OWNERCARD",
+        "E07:Payroll row 8",
+        "E09:p. 1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "D034",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Insurance movement.",
+      "answer": "Insurance bank movement, coverage and prepaid balances are unquantifiable. Exclude an unsupported posting and request the invoice, policy and opening ledger.",
+      "evidence": [
+        "E00:p. 1",
+        "E02:all bank rows",
+        "E08:Assets"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "D035",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Water-damaged stock.",
+      "answer": "Zero carrying value for the €22,000 damaged goods after write-down. Track the separate €2,000 disposal estimate in liquidity planning.",
+      "evidence": [
+        "E05:pp. 1–2",
+        "E11:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D036",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Customer insolvency.",
+      "answer": "Full €18,000 R-17 impairment. Liquidation notice confirms zero recovery and a condition at 31 August. Keep delivered sales revenue.",
+      "evidence": [
+        "E03:WEB-NCB",
+        "E04:R-17",
+        "E11:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D037",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Former employee claim.",
+      "answer": "Recognize €25,000 legal expense and provision within counsel’s €20,000–€30,000 range. No closing payment.",
+      "evidence": [
+        "E09:p. 2",
+        "E11:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D038",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Purchase total.",
+      "answer": "Recognize €459,000 of materials acquired and received in the period. €378,000 bank payments include opening balance settlements and are measured separately.",
+      "evidence": [
+        "E06:p. 1",
+        "E05:p. 2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D039",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Cash collections total.",
+      "answer": "€899,000 total customer cash = €774,000 current sales collections + €35,000 opening AR settlement + €90,000 advances. AR collections alone are €809,000.",
+      "evidence": [
+        "E02:customer credit lines",
+        "E03:CRM Export",
+        "E04:p. 2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D040",
+      "category": "evidence_matching",
+      "reviewTier": "operational",
+      "question": "Resolve the source and treatment of Closing bank balance.",
+      "answer": "€60,000 confirmed closing bank cash from €80,000 opening cash plus €139,000 operating, less €80,000 investing and €79,000 net financing.",
+      "evidence": [
+        "E02:OPEN and OWNERCARD",
+        "E11:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D041",
+      "category": "classification",
+      "reviewTier": "material_judgment",
+      "question": "Classify September customer deposits.",
+      "answer": "Classify €90,000 as current contract liabilities and operating cash receipts.",
+      "evidence": [
+        "E02:DEP-NB and DEP-FF2",
+        "E04:p. 2",
+        "E03:FUT-01 and FUT-02"
+      ],
+      "confidence": "high",
+      "aiProposal": "Record €90,000 as an August operating receipt and current contract liability. NB-SEP brought in €60,000 and FF-SEP €30,000, but the September events had no performance by 31 August (02 bank DEP-NB and DEP-FF2, 04 p.2). Correcting management's August revenue reduces profit and equity €90,000 and increases liabilities €90,000, with cash unchanged.",
+      "independentChallenge": "Recognize €90,000 as a current contract liability and operating cash received. Bank DEP-NB (€60,000) and DEP-FF2 (€30,000) are separate September reservations matched to NB-SEP and FF-SEP in signed contracts (04 p.2) with August performance of €0. Correcting premature sales reduces August profit and equity and increases liabilities by €90,000. Cash remains received.",
+      "studentReasoning": "I tested performance at 31 August against both September dates. No performance is evidenced. The effect reverses premature revenue against liabilities and preserves bank cash.",
+      "statementEffect": {
+        "profit": -90000,
+        "cash": 0,
+        "assets": 0,
+        "liabilities": 90000,
+        "equity": -90000
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D042",
+      "category": "classification",
+      "reviewTier": "material_judgment",
+      "question": "Classify New bank borrowing.",
+      "answer": "Recognize the €50,000 funding as debt and financing cash.",
+      "evidence": [
+        "E02:LOAN-ADV",
+        "E09:p. 1",
+        "E11:p. 1"
+      ],
+      "confidence": "high",
+      "aiProposal": "Record Baltic Bank's €50,000 advance as debt and a financing receipt. The signed facility requires repayment and the 1 March bank entry corroborates it (09 p.1, 02 LOAN-ADV). Reverse €50,000 of strategic income, lower profit and equity €50,000 and increase liabilities €50,000. Cash remains recorded and moves to financing.",
+      "independentChallenge": "Recognize the €50,000 Baltic Bank advance as debt with a financing cash inflow. The loan agreement summary and 1 March LOAN-ADV line establish repayment terms and funding. Reclassifying strategic income reduces reported profit and equity by €50,000 and increases loan liabilities by €50,000 without changing bank cash. Keep the €19,000 principal payment and €12,000 interest expense separate.",
+      "studentReasoning": "I matched the bank narration and advance to the repayable agreement. Relative to the strategic-income label, profit/equity decrease and borrowing rises by €50,000. Total cash is unaffected by classification.",
+      "statementEffect": {
+        "profit": -50000,
+        "cash": 0,
+        "assets": 0,
+        "liabilities": 50000,
+        "equity": -50000
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D043",
+      "category": "classification",
+      "reviewTier": "material_judgment",
+      "question": "Classify Packaging machine.",
+      "answer": "Capitalize the €60,000 machine from 10 May. Treat cash paid as investing.",
+      "evidence": [
+        "E02:CAPEX-PACK",
+        "E06:A-910",
+        "E08:Assets row 5"
+      ],
+      "confidence": "high",
+      "aiProposal": "Capitalize the €60,000 Pack-O-Matic 9000 in PPE and classify its cash payment as investing. Invoice A-910 and the asset register identify a new asset available for use on 10 May (06 p.2, 08 Assets rows 4–5, 02 CAPEX-PACK). Reverse its repair-expense classification. Allocate depreciation through the period schedule starting when available for use, without inventing asset-specific depreciation.",
+      "independentChallenge": "Capitalize €60,000 for the Pack-O-Matic 9000 on 10 May, when A-910 and the asset register say it was installed and available for use. CAPEX-PACK is an investing outflow. Reversing the management repair treatment restores €60,000 to pre-depreciation PPE and profit, with total depreciation booked separately.",
+      "studentReasoning": "I checked installation and ready-for-use against invoice A-910. Compared with management’s expense treatment, capitalization moves €60,000 to PPE before the separately measured period depreciation.",
+      "statementEffect": {
+        "profit": 60000,
+        "cash": 0,
+        "assets": 60000,
+        "liabilities": 0,
+        "equity": 60000
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D044",
+      "category": "classification",
+      "reviewTier": "material_judgment",
+      "question": "Classify Photo booth.",
+      "answer": "Capitalize the €20,000 owned photo booth. Treat payment as investing.",
+      "evidence": [
+        "E02:CAPEX-PHOTO",
+        "E06:P-404",
+        "E08:Assets row 6"
+      ],
+      "confidence": "high",
+      "aiProposal": "Capitalize the €20,000 Regret Photo Booth in PPE and classify its payment as investing. Invoice P-404 and the asset register show equipment available for use on 10 May (06 p.2, 08 Assets row 6, 02 CAPEX-PHOTO). Reverse its marketing-expense classification and include it in the period depreciation assessment.",
+      "independentChallenge": "Capitalize €20,000 for the Regret Photo Booth. P-404 and the asset workbook show the booth ready on 10 May, and CAPEX-PHOTO is an investing cash outflow. The owned booth supports repeated events. Reverse the marketing classification and apply the period depreciation estimate separately.",
+      "studentReasoning": "I checked the asset’s availability and repeated use in events. The effect reverses its management marketing classification before recognition of separate depreciation.",
+      "statementEffect": {
+        "profit": 20000,
+        "cash": 0,
+        "assets": 20000,
+        "liabilities": 0,
+        "equity": 20000
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D045",
+      "category": "classification",
+      "reviewTier": "material_judgment",
+      "question": "Classify Machine belt and calibration.",
+      "answer": "Expense the €10,000 belt, cleaning and calibration as operating repair.",
+      "evidence": [
+        "E02:REPAIR",
+        "E06:R-771",
+        "E08:Assets row 7"
+      ],
+      "confidence": "high",
+      "aiProposal": "Expense the full €10,000 as operating repairs in July and classify the payment as operating. R-771 was a belt replacement, cleaning and calibration that restored normal output without increasing capacity or useful life (06 p.2, 08 Assets row 7, 02 REPAIR). Reversing the PPE treatment lowers PPE, profit and equity €10,000 before depreciation considerations.",
+      "independentChallenge": "Expense the €10,000 July belt, cleaning and calibration as operating repairs. R-771 and the asset register describe restored output with no extra capacity or longer useful life. REPAIR is an operating cash outflow. The capitalized alternative would overstate pre-depreciation PPE and profit by €10,000.",
+      "studentReasoning": "I checked the invoice description for added capacity or extended useful life. It restores normal output. Relative to booked PPE, expense lowers profit and assets by €10,000 without moving bank cash.",
+      "statementEffect": {
+        "profit": -10000,
+        "cash": 0,
+        "assets": -10000,
+        "liabilities": 0,
+        "equity": -10000
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D046",
+      "category": "classification",
+      "reviewTier": "material_judgment",
+      "question": "Classify Owner villa deposit.",
+      "answer": "Book the €70,000 2026 villa debit as a distribution and financing payment. Verify the reservation date mismatch.",
+      "evidence": [
+        "E02:VILLA",
+        "E09:pp. 1–2",
+        "E10:p. 2"
+      ],
+      "confidence": "medium",
+      "aiProposal": "Classify the €70,000 Sunset Villa reservation as a distribution to the owner, with a financing outflow and a direct reduction of equity. The reservation was in the founder's personal name, with no customer meeting or evidence of a company repayment right (09 p.1, 02 VILLA, 10 p.2). Treat it as part of the €110,000 combined owner spending recorded on the bank.",
+      "independentChallenge": "Treat the €70,000 Sunset Villa bank debit as an owner distribution and financing outflow. Source 09 p.1 identifies a private reservation in the founder's name with no customer meeting. The illustrated reservation on p.2 shows August 2024 stay dates, while VILLA is paid in August 2026. Trace the mismatch and any opening liability, but book the evidenced 2026 disbursement to distributions pending documentation. No company recovery right or approved compensation is evidenced.",
+      "studentReasoning": "I found personal ownership and no customer activity or recovery right. Compared with charging marketing, reversing the expense raises profit €70,000 and the equal distribution leaves total equity unchanged. The reservation image’s 2024 dates warrant follow-up against the 2026 bank debit.",
+      "statementEffect": {
+        "profit": 70000,
+        "cash": 0,
+        "assets": 0,
+        "liabilities": 0,
+        "equity": 0
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D047",
+      "category": "classification",
+      "reviewTier": "material_judgment",
+      "question": "Classify Owner card spending.",
+      "answer": "Book €40,000 other owner-card spending as a distribution and financing payment.",
+      "evidence": [
+        "E02:OWNERCARD",
+        "E07:Payroll row 8",
+        "E09:p. 1"
+      ],
+      "confidence": "medium",
+      "aiProposal": "Classify the €40,000 other owner-card payment as a distribution, with a financing outflow and a direct reduction of equity. The only €110,000 founder bonus line lacks employment approval and duplicates the combined €70,000 villa and €40,000 other-card bank outflows (07 Payroll row 8, 09 p.1, 02 VILLA and OWNERCARD). No incremental payroll expense or cash flow is supported.",
+      "independentChallenge": "Treat the €40,000 separate OWNERCARD bank outflow as a distribution to equity and financing cash flow, subject to receipt-level investigation. Source 09 p.1 distinguishes it from the €70,000 villa. Payroll row 8's €110,000 founder 'bonus' duplicates those two debits and lacks employment approval. Recognize no separate payroll or owner receivable on the available evidence.",
+      "studentReasoning": "I traced the founder bonus total to the villa and card bank debits, with no separate authorized pay. Relative to expensing this card amount, the profit increase is offset in total equity by the distribution.",
+      "statementEffect": {
+        "profit": 40000,
+        "cash": 0,
+        "assets": 0,
+        "liabilities": 0,
+        "equity": 0
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D048",
+      "category": "classification",
+      "reviewTier": "material_judgment",
+      "question": "Classify Physical product materials consumed.",
+      "answer": "Use €405,000 physical product COGS on the supported movement basis. Keep stock damage separate.",
+      "evidence": [
+        "E05:pp. 1–2",
+        "E06:p. 1"
+      ],
+      "confidence": "medium",
+      "aiProposal": "Classify physical product materials as cost of goods sold. The warehouse note gives €405,000 of delivered-sales consumption and the independent saleable count implies €396,000 effective COGS after a separate €9,000 favorable reconciliation. Retain the source charge and display the €9,000 adjustment explicitly without attributing its cause. Keep the €22,000 damaged-stock charge separate (05 pp.1–2, 06 p.1).",
+      "independentChallenge": "Charge €405,000 to physical product COGS for materials consumed on valid deliveries (05 p.2), with acquisition and supplier settlement tracked separately. Exclude the €22,000 basement loss from sold-product cost for gross margin analysis. The warehouse count would imply €396,000 consumed if the other inputs were fixed, so keep the €9,000 conflict open.",
+      "studentReasoning": "I checked the stated consumption against both possible closing stock figures. I retained the explicit usage pending count valuation and cut-off work. The effect is the sold-materials journal before separately booking purchases and damage.",
+      "statementEffect": {
+        "profit": -405000,
+        "cash": 0,
+        "assets": -405000,
+        "liabilities": 0,
+        "equity": -405000
+      },
+      "changedFromAI": true,
+      "agentDisagreement": true
+    },
+    {
+      "id": "D049",
+      "category": "classification",
+      "reviewTier": "material_judgment",
+      "question": "Classify Event staff payroll.",
+      "answer": "Present €80,000 event staff expense as direct service cost.",
+      "evidence": [
+        "E07:Payroll rows 4–7",
+        "E02:PAYROLL"
+      ],
+      "confidence": "high",
+      "aiProposal": "Move €80,000 of event delivery payroll from administration to direct service costs. €75,000 of event payroll cash is included in €231,000 total bank payroll and expense recognition follows work performed (07 Payroll rows 4 and 7, 02 PAYROLL). Gross profit falls €80,000 from the reclassification, with total profit and other statements unchanged.",
+      "independentChallenge": "Assign €80,000 event delivery staff payroll to direct service costs because the staff worked on paid events (07 Payroll row 4). Its €75,000 cash-paid column is an operating cash component, and the €5,000 expense-minus-payment difference contributes to the accrual roll-forward. This direct-versus-admin presentation changes gross margin while total payroll expense is unchanged.",
+      "studentReasoning": "I matched staff responsibilities to paid events. Relative to administration, direct classification reduces gross profit by €80,000 and reduces operating expense by the same amount. Full-period profit is unchanged.",
+      "statementEffect": {
+        "profit": 0,
+        "cash": 0,
+        "assets": 0,
+        "liabilities": 0,
+        "equity": 0
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D050",
+      "category": "classification",
+      "reviewTier": "operational",
+      "question": "Classify Sales team payroll.",
+      "answer": "€72,000 sales payroll is commercial operating expense. €68,000 is the department cash component.",
+      "evidence": [
+        "E07:Payroll row 5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D051",
+      "category": "classification",
+      "reviewTier": "operational",
+      "question": "Classify Office payroll.",
+      "answer": "€96,000 office/finance payroll is administrative operating expense. €88,000 is the department cash component.",
+      "evidence": [
+        "E07:Payroll row 6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D052",
+      "category": "classification",
+      "reviewTier": "operational",
+      "question": "Classify Rent.",
+      "answer": "€48,000 occupancy expense and operating cash on supplied terms. Revisit lease accounting if a qualifying agreement is obtained.",
+      "evidence": [
+        "E02:RENT"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D053",
+      "category": "classification",
+      "reviewTier": "operational",
+      "question": "Classify Marketing.",
+      "answer": "€55,000 promotion is operating expense. Owner’s personal villa is outside marketing.",
+      "evidence": [
+        "E02:MKT",
+        "E09:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D054",
+      "category": "classification",
+      "reviewTier": "operational",
+      "question": "Classify Software.",
+      "answer": "€16,000 subscription operating expense and operating cash, with no capital asset supported.",
+      "evidence": [
+        "E02:SOFT"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D055",
+      "category": "classification",
+      "reviewTier": "operational",
+      "question": "Classify Utilities.",
+      "answer": "€12,000 utility operating expense and operating cash.",
+      "evidence": [
+        "E02:UTIL"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D056",
+      "category": "classification",
+      "reviewTier": "material_judgment",
+      "question": "Classify Depreciation.",
+      "answer": "Recognize €24,000 period depreciation against accumulated depreciation.",
+      "evidence": [
+        "E08:Assets rows 4–8",
+        "E06:p. 2"
+      ],
+      "confidence": "medium",
+      "aiProposal": "Recognize non-cash depreciation of €24,000 against accumulated depreciation using the independent schedule estimate referenced in the asset workbook. This lowers profit, net PPE and equity by €24,000 and leaves cash unchanged (08 Assets rows 4–8).",
+      "independentChallenge": "Recognize €24,000 noncash depreciation expense and accumulated depreciation, using 08 Assets row 8's independent schedule estimate. Link the 10 May available-for-use dates from invoice A-910 and P-404 to the eventual asset-level schedule. Carry net PPE of €191,000 with no depreciation expense duplicate from the repair.",
+      "studentReasoning": "I used the cited estimate and verified both assets’ available-for-use dates. The charge shown is relative to omitting it. Asset lives and the allocation schedule remain unverified.",
+      "statementEffect": {
+        "profit": -24000,
+        "cash": 0,
+        "assets": -24000,
+        "liabilities": 0,
+        "equity": -24000
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D057",
+      "category": "classification",
+      "reviewTier": "material_judgment",
+      "question": "Classify Bad receivable.",
+      "answer": "Record full €18,000 receivable impairment with delivered revenue preserved.",
+      "evidence": [
+        "E03:WEB-NCB",
+        "E04:R-17",
+        "E11:p. 1"
+      ],
+      "confidence": "high",
+      "aiProposal": "Treat the €18,000 R-17 balance as receivable impairment. The 3 September liquidator's notice confirms insolvency at 31 August and zero expected recovery. The R-17 label does not demonstrate a commercial return or revenue reversal (03 CRM Export row 9, 04 p.2, 11 p.1). Lower net receivables, profit and equity €18,000, with no current cash effect.",
+      "independentChallenge": "Charge €18,000 credit impairment in August against the R-17 balance already within WEB-NCB's €53,000 gross open amount (03 CRM row 9, 04 p.2, 11 p.1). Subsequent liquidation confirms a pre-close condition and nil recovery. Preserve gross sales and reduce receivables, profit and equity by €18,000 with no bank effect.",
+      "studentReasoning": "The liquidation evidence confirms a reporting-date credit loss and nil recovery. I kept R-17 inside the WEB-NCB gross receivable and reduced its carrying amount once, relative to leaving it unimpaired.",
+      "statementEffect": {
+        "profit": -18000,
+        "cash": 0,
+        "assets": -18000,
+        "liabilities": 0,
+        "equity": -18000
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D058",
+      "category": "classification",
+      "reviewTier": "material_judgment",
+      "question": "Classify Damaged stock.",
+      "answer": "Write damaged basement inventory down by €22,000 to nil.",
+      "evidence": [
+        "E05:pp. 1–2",
+        "E11:p. 1"
+      ],
+      "confidence": "high",
+      "aiProposal": "Write the €22,000 basement stock down to zero and charge a separate inventory loss. The count identifies the physically present stock as water-damaged and the later assessment corroborates zero resale value at the reporting date (05 pp.1–2, 11 p.1). The approximately €2,000 disposal quote is a distinct prospective cost. Recognize it as a separate provision only if evidence establishes a present disposal obligation.",
+      "independentChallenge": "Record a €22,000 noncash inventory write-down to zero for the unsaleable basement goods, supported by Marta's 31 August count and the later independent assessment (05 pp.1–2 and 11 p.1). Cash is unchanged at close. Track the separate approximately €2,000 disposal quote as exposure pending evidence of a present disposal obligation.",
+      "studentReasoning": "The count establishes physical presence and the external assessment establishes zero recoverable value. The write-down removes carrying cost. The separate €2,000 removal quote alone does not establish a second August liability.",
+      "statementEffect": {
+        "profit": -22000,
+        "cash": 0,
+        "assets": -22000,
+        "liabilities": 0,
+        "equity": -22000
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D059",
+      "category": "classification",
+      "reviewTier": "material_judgment",
+      "question": "Classify Probable legal claim.",
+      "answer": "Recognize a €25,000 legal provision and expense.",
+      "evidence": [
+        "E09:p. 2",
+        "E11:p. 1"
+      ],
+      "confidence": "high",
+      "aiProposal": "Recognize a €25,000 employee-claim expense and provision as of August. External counsel assessed a probable obligation on 31 August and the later letter confirms it. Disclose the €20,000 to €30,000 range and zero payments (09 p.2, 11 p.1). Base profit and equity decrease €25,000 and liabilities increase €25,000.",
+      "independentChallenge": "Recognize a €25,000 expense and provision for the former employee claim. Counsel's 31 August view is probable and estimable, with later confirmation of the August condition (09 p.2 and 11 p.1). There is no August settlement cash. Counsel's €20,000–€30,000 range changes profit, liabilities and equity by up to €5,000 around the base estimate.",
+      "studentReasoning": "I matched the year-to-date reporting date to counsel’s original probable assessment and later confirmation. The effect is relative to omission. There was no legal settlement cash at close.",
+      "statementEffect": {
+        "profit": -25000,
+        "cash": 0,
+        "assets": 0,
+        "liabilities": 25000,
+        "equity": -25000
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D060",
+      "category": "classification",
+      "reviewTier": "operational",
+      "question": "Classify Insurance consumed.",
+      "answer": "Recognize evidenced coverage consumed as operating expense against prepaid insurance if paid in advance. No amount is supported for this period.",
+      "evidence": [
+        "E02:all bank rows",
+        "E08:Assets"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "D061",
+      "category": "classification",
+      "reviewTier": "operational",
+      "question": "Classify Unpaid interest.",
+      "answer": "€2,000 accrued interest is a liability. Expense is €12,000 and cash paid is €10,000.",
+      "evidence": [
+        "E02:INT",
+        "E09:p. 1",
+        "E11:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D062",
+      "category": "classification",
+      "reviewTier": "operational",
+      "question": "Classify Unpaid payroll.",
+      "answer": "€32,000 accrued payroll is an operating liability. Includes €15,000 opening accrual plus €17,000 net period movement.",
+      "evidence": [
+        "E02:PAYROLL",
+        "E07:Payroll row 7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D063",
+      "category": "classification",
+      "reviewTier": "operational",
+      "question": "Classify Unpaid suppliers.",
+      "answer": "€126,000 confirmed AP is a trade liability. Recognize goods received separately from the payment date.",
+      "evidence": [
+        "E02:supplier debit lines",
+        "E06:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D064",
+      "category": "classification",
+      "reviewTier": "material_judgment",
+      "question": "Classify Delivered NorthStar contract.",
+      "answer": "Recognize €180,000 NorthStar product revenue on 12 February and fully clear the receivable.",
+      "evidence": [
+        "E02:RCPT-NS",
+        "E03:C-001",
+        "E04:INV-26012"
+      ],
+      "confidence": "high",
+      "aiProposal": "Recognize €180,000 in product revenue for NorthStar Events on its 12 February acceptance of INV-26012. Match the N STAR €180,000 receipt to the invoice despite name variations and leave no receivable (04 p.1, 03 CRM Export row 4, 02 RCPT-NS).",
+      "independentChallenge": "Book €180,000 product revenue when NorthStar accepted INV-26012 on 12 February. Match all €180,000 to RCPT-NS from N STAR EVENTS and carry €0 receivable. The CRM aliases refer to the same customer and sale (04 p.1 and 03 CRM C-001).",
+      "studentReasoning": "I reconciled the CRM aliases to one accepted invoice and one bank settlement. The effect is the combined revenue and collection excluding related direct costs.",
+      "statementEffect": {
+        "profit": 180000,
+        "cash": 180000,
+        "assets": 180000,
+        "liabilities": 0,
+        "equity": 180000
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D065",
+      "category": "classification",
+      "reviewTier": "material_judgment",
+      "question": "Classify Delivered Freedom contract.",
+      "answer": "Recognize €200,000 Freedom product revenue on 18 March, with €58,000 closing AR.",
+      "evidence": [
+        "E02:RCPT-FF",
+        "E03:C-002",
+        "E04:INV-26031 and FF-SEP"
+      ],
+      "confidence": "high",
+      "aiProposal": "Recognize €200,000 of Never Call Back box revenue on Freedom Festivals' acceptance of INV-26031 on 18 March. The €142,000 bank settlement leaves €58,000 receivable. The September Fresh Freedom deposit is a separate customer obligation (04 pp.1–2, 03 CRM Export row 5, 02 RCPT-FF).",
+      "independentChallenge": "Book €200,000 product revenue on Freedom Festivals' acceptance of INV-26031 on 18 March, with €142,000 operating collection RCPT-FF and €58,000 gross receivable. Fresh Freedom UK's €30,000 FF-SEP receipt is a separate future contract and does not settle Freedom Festivals' balance (04 pp.1–2, 03 CRM C-002/FUT-02).",
+      "studentReasoning": "I reconciled the residual to the accepted agreement. The Fresh Freedom advance relates to a separate future booking. The effect includes €142,000 cash and €58,000 AR before direct costs.",
+      "statementEffect": {
+        "profit": 200000,
+        "cash": 142000,
+        "assets": 200000,
+        "liabilities": 0,
+        "equity": 200000
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D066",
+      "category": "classification",
+      "reviewTier": "material_judgment",
+      "question": "Classify Completed Phoenix event.",
+      "answer": "Recognize €100,000 Phoenix service revenue on 29 April with €30,000 closing AR.",
+      "evidence": [
+        "E02:RCPT-PHX",
+        "E03:C-003",
+        "E04:INV-26047"
+      ],
+      "confidence": "high",
+      "aiProposal": "Recognize €100,000 of Phoenix event-service revenue on 29 April completion corroborated by the customer's email acceptance. Match €70,000 received under PHOENIX PEOPLE TEAM and retain €30,000 receivable (04 p.1 INV-26047, 03 CRM Export row 6, 02 RCPT-PHX).",
+      "independentChallenge": "Book €100,000 event service revenue when the Phoenix event was completed and accepted by email on 29 April. Match the Phoenix People Team €70,000 receipt to Phoenix HR invoice INV-26047 through the CRM and carry €30,000 gross receivable (04 p.1, 03 CRM C-003 and RCPT-PHX).",
+      "studentReasoning": "I linked the acceptance email and completed event to the matched CRM invoice and bank alias. The effect includes the €70,000 settlement and €30,000 AR before direct service cost.",
+      "statementEffect": {
+        "profit": 100000,
+        "cash": 70000,
+        "assets": 100000,
+        "liabilities": 0,
+        "equity": 100000
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D067",
+      "category": "classification",
+      "reviewTier": "material_judgment",
+      "question": "Classify Delivered Liberty order.",
+      "answer": "Recognize €120,000 mixed-box revenue with €25,000 receivable on 20 June delivery.",
+      "evidence": [
+        "E02:RCPT-LIB",
+        "E03:C-004",
+        "E04:INV-26063"
+      ],
+      "confidence": "high",
+      "aiProposal": "Recognize €120,000 of product revenue for Liberty's delivered mixed boxes on 20 June. Acceptance was in full, the €95,000 receipt is documented and €25,000 remains receivable. The source does not allocate the mixed invoice's revenue to individual box lines (04 p.1 INV-26063, 03 CRM Export row 7, 02 RCPT-LIB).",
+      "independentChallenge": "Recognize €120,000 product revenue from the accepted Liberty Hotels mixed order delivered on 20 June. INV-26063 and RCPT-LIB support €95,000 operating collections and €25,000 gross receivable (04 p.1, 03 CRM C-004). No sales split between the box lines is supported by this mixed-order evidence.",
+      "studentReasoning": "The customer accepted the full order and €95,000 appears once in cash. The effect includes collection and unpaid revenue before COGS. The mixed sale has no supported split by box line.",
+      "statementEffect": {
+        "profit": 120000,
+        "cash": 95000,
+        "assets": 120000,
+        "liabilities": 0,
+        "equity": 120000
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D068",
+      "category": "classification",
+      "reviewTier": "material_judgment",
+      "question": "Classify Undelivered September events.",
+      "answer": "Book €0 August earned revenue and €90,000 of advances for undelivered jobs.",
+      "evidence": [
+        "E02:DEP-NB and DEP-FF2",
+        "E03:FUT-01 and FUT-02",
+        "E04:p. 2"
+      ],
+      "confidence": "high",
+      "aiProposal": "Recognize zero August revenue on the 15 and 24 September events because neither was delivered by 31 August. Keep the €60,000 and €30,000 paid amounts as current contract liabilities and release them as performance occurs (04 p.2, 03 CRM Export rows 10–11, 02 DEP-NB and DEP-FF2).",
+      "independentChallenge": "Recognize €0 August revenue and €0 trade receivable for NB-SEP and FF-SEP. The signed commitments are for 15 and 24 September and August performance was nil (04 p.2). Carry the €90,000 cash already received as a contract liability, release each balance as its event is delivered, and avoid booking the liability again under D041.",
+      "studentReasoning": "I checked both delivery dates against cut-off and found nil August performance. This effect shows the original receipts and liabilities without a revenue entry. D041 shows the alternative correction from management.",
+      "statementEffect": {
+        "profit": 0,
+        "cash": 90000,
+        "assets": 90000,
+        "liabilities": 90000,
+        "equity": 0
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D069",
+      "category": "classification",
+      "reviewTier": "operational",
+      "question": "Classify Loan principal payment.",
+      "answer": "€19,000 bank principal paid is financing cash and reduces the loan. No expense component.",
+      "evidence": [
+        "E02:PRINCIPAL",
+        "E09:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D070",
+      "category": "classification",
+      "reviewTier": "operational",
+      "question": "Classify Equipment purchase.",
+      "answer": "€80,000 owned equipment capitalized and shown as investing outflow. Depreciate from availability for use.",
+      "evidence": [
+        "E02:CAPEX-PACK and CAPEX-PHOTO",
+        "E06:p. 2",
+        "E08:Assets rows 5–6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D071",
+      "category": "estimation",
+      "reviewTier": "material_judgment",
+      "question": "Estimate Closing bad-debt allowance/write-off and document the basis.",
+      "answer": "Use a €18,000 loss allowance, yielding €168,000 net receivables.",
+      "evidence": [
+        "E03:WEB-NCB",
+        "E04:R-17",
+        "E11:p. 1"
+      ],
+      "confidence": "high",
+      "aiProposal": "Estimate a 100% impairment of the €18,000 R-17 balance, supported by the liquidator's zero-distribution expectation linked to the reporting date. From €186,000 gross trade receivables, report €168,000 net including €35,000 net Never Call Back web receivables. Charge impairment once whether implemented through an allowance or a write-off (03 CRM Export rows 5–9, 04 p.2, 11 p.1).",
+      "independentChallenge": "Set a full €18,000 August loss allowance against R-17 with nil expected liquidation recovery. The liquidator's 3 September notice confirms the 31 August condition (04 p.2 and 11 p.1). Maintain the customer-level gross/allowance trail for audit or show an equivalent write-off and no second expense. Total gross receivables €186,000 and net €168,000.",
+      "studentReasoning": "The liquidator expects no distribution. I retained the gross balance in the customer trail and included the allowance once. The figures show the impairment journal from €186,000 gross AR.",
+      "statementEffect": {
+        "profit": -18000,
+        "cash": 0,
+        "assets": -18000,
+        "liabilities": 0,
+        "equity": -18000
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D072",
+      "category": "estimation",
+      "reviewTier": "material_judgment",
+      "question": "Estimate Damaged inventory write-off and document the basis.",
+      "answer": "Write off the entire €22,000 carrying value. Forecast €2,000 removal separately.",
+      "evidence": [
+        "E05:pp. 1–2",
+        "E11:p. 1"
+      ],
+      "confidence": "high",
+      "aiProposal": "Write off €22,000 of unsaleable water-damaged stock to its €0 recoverable value. The later assessor confirms the condition observed at count. Disclose the separate approximately €2,000 disposal estimate and require evidence of a present obligation before provisioning it. A disposal-only provision would lower base profit and equity an additional €2,000 and increase liabilities €2,000, with cash unchanged (05 pp.1–2, 11 p.1).",
+      "independentChallenge": "Use a €22,000 full carrying-value write-down and zero remaining basement stock value, based on the 31 August count and subsequent independent stock assessment. The approximately €2,000 removal quote is a different cost. Include it in forecast liquidity and model an incremental expense/provision only if a 31 August present obligation is substantiated (05 pp.1–2 and 11 p.1).",
+      "studentReasoning": "I compared the 31 August count with the independent condition assessment. Nil saleable value supports the full August charge. A verified present disposal obligation would add a separate €2,000 provision.",
+      "statementEffect": {
+        "profit": -22000,
+        "cash": 0,
+        "assets": -22000,
+        "liabilities": 0,
+        "equity": -22000
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D073",
+      "category": "estimation",
+      "reviewTier": "material_judgment",
+      "question": "Estimate Legal provision and document the basis.",
+      "answer": "Set the probable claim provision at €25,000 and disclose €20,000–€30,000.",
+      "evidence": [
+        "E09:p. 2",
+        "E11:p. 1"
+      ],
+      "confidence": "high",
+      "aiProposal": "Book the lawyer's €25,000 best estimate for the probable former-employee claim at 31 August. Counsel's €20,000 to €30,000 estimate implies profit and equity sensitivity of plus or minus €5,000 and opposite liability sensitivity, with cash unchanged until settlement (09 p.2, 11 p.1).",
+      "independentChallenge": "Book counsel's €25,000 best estimate for the probable pre-close employee claim. Test €20,000 and €30,000 as alternative provisions, moving August profit and equity +€5,000 or −€5,000 respectively with no cash impact before settlement. Retain the 31 August letter and later confirmation on file (09 p.2, 11 p.1).",
+      "studentReasoning": "I used counsel’s best estimate at cut-off. The entry is measured against omission. Each €5,000 variation changes profit and equity inversely to liabilities, with cash pending settlement.",
+      "statementEffect": {
+        "profit": -25000,
+        "cash": 0,
+        "assets": 0,
+        "liabilities": 25000,
+        "equity": -25000
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D074",
+      "category": "estimation",
+      "reviewTier": "material_judgment",
+      "question": "Estimate Period depreciation and document the basis.",
+      "answer": "Use the €24,000 estimate. Closing accumulated depreciation is €69,000.",
+      "evidence": [
+        "E08:Assets rows 4–8",
+        "E06:p. 2"
+      ],
+      "confidence": "medium",
+      "aiProposal": "Use €24,000 period depreciation from the independent schedule estimate referenced in the asset workbook. With €45,000 opening accumulated depreciation and no evidenced PPE disposals, close at €69,000 accumulated depreciation. €180,000 opening cost plus €80,000 capital additions leaves €260,000 gross PPE and €191,000 net PPE. Confidence is limited by the unavailable asset-by-asset lives and underlying schedule (08 Assets rows 4–8, 06 p.2).",
+      "independentChallenge": "Use €24,000 from the cited independent estimate in 08 Assets row 8. The evidence supports opening accumulated depreciation of €45,000 and two additions in service from 10 May but provides no lives, residual values or detailed calculations. Closing accumulated depreciation is €69,000 and €260,000 gross less €69,000 gives net PPE of €191,000. Verify the estimate against the asset-level schedule before valuation.",
+      "studentReasoning": "I checked the opening reserve of €45,000 and excluded repairs from additions. The effect records the period charge relative to zero. I need the asset-level workpaper before valuation sign-off.",
+      "statementEffect": {
+        "profit": -24000,
+        "cash": 0,
+        "assets": -24000,
+        "liabilities": 0,
+        "equity": -24000
+      },
+      "changedFromAI": false,
+      "agentDisagreement": false
+    },
+    {
+      "id": "D075",
+      "category": "estimation",
+      "reviewTier": "material_judgment",
+      "question": "Estimate Closing inventory and document the basis.",
+      "answer": "Use €112,000 provisional inventory. Retain €121,000 as the physical-count comparison.",
+      "evidence": [
+        "E05:pp. 1–2",
+        "E06:p. 1",
+        "E11:p. 1"
+      ],
+      "confidence": "low",
+      "aiProposal": "Use the dated physical count for inventory: €79,000 Finally Single plus €42,000 Never Call Back plus €0 damaged equals €121,000. The stated €80,000 opening plus €459,000 purchased less €405,000 delivered consumption less €22,000 damage yields €112,000. Show the unresolved €9,000 favorable adjustment explicitly within materials under the count-based base case, and disclose €112,000 inventory and €65,000 net profit under the roll-forward alternative. Confidence in the cause is low (05 pp.1–2, 06 p.1, 11 p.1).",
+      "independentChallenge": "Use provisional closing inventory of €112,000 from €80,000 opening stock + €459,000 supported receipts − €405,000 evidenced sold-product usage − €22,000 impairment. The saleable warehouse count is €121,000, comprised of €79,000 and €42,000, so a €9,000 count-to-ledger difference remains unresolved (05 pp.1–2 and 06 p.1). If SKU valuation, cut-off and movements corroborate the count with remaining inputs unchanged, €396,000 COGS and €121,000 stock would raise profit and equity by €9,000 without cash impact.",
+      "studentReasoning": "I would need a verified movement or valuation correction before booking €9,000 extra stock. Relative to Agent 1’s count-based case, the selected basis reduces inventory, profit and equity by €9,000. Neither basis changes cash.",
+      "statementEffect": {
+        "profit": -9000,
+        "cash": 0,
+        "assets": -9000,
+        "liabilities": 0,
+        "equity": -9000
+      },
+      "changedFromAI": true,
+      "agentDisagreement": true
+    },
+    {
+      "id": "D076",
+      "category": "estimation",
+      "reviewTier": "operational",
+      "question": "Estimate Closing receivables and document the basis.",
+      "answer": "€186,000 gross closing AR less €18,000 R-17 allowance equals €168,000 net. Individual gross opens are €0k, €58k, €30k, €25k, €20k and €53k in schedule order.",
+      "evidence": [
+        "E02:customer credit lines",
+        "E03:CRM Export rows 4–9",
+        "E11:p. 1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "D077",
+      "category": "estimation",
+      "reviewTier": "operational",
+      "question": "Estimate Repair versus improvement amount and document the basis.",
+      "answer": "Repair expense €10,000 and improvement €0. The work restored ordinary operation without increasing capacity or useful life.",
+      "evidence": [
+        "E02:REPAIR",
+        "E06:R-771",
+        "E08:Assets row 7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D078",
+      "category": "estimation",
+      "reviewTier": "operational",
+      "question": "Estimate Insurance expense and document the basis.",
+      "answer": "Unquantifiable. Obtain premiums, coverage dates and opening prepayments. €0 is included in the reconstruction because support is absent, not because coverage was shown to be free.",
+      "evidence": [
+        "E02:all bank rows",
+        "E08:Assets"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "D079",
+      "category": "estimation",
+      "reviewTier": "operational",
+      "question": "Estimate Interest payable and document the basis.",
+      "answer": "€12,000 interest expense less €10,000 paid equals €2,000 interest payable, externally confirmed.",
+      "evidence": [
+        "E02:INT",
+        "E09:p. 1",
+        "E11:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D080",
+      "category": "estimation",
+      "reviewTier": "operational",
+      "question": "Estimate Accrued payroll and document the basis.",
+      "answer": "€15,000 opening plus €248,000 earned less €231,000 paid leaves €32,000 accrued.",
+      "evidence": [
+        "E02:PAYROLL",
+        "E07:Payroll row 7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D081",
+      "category": "estimation",
+      "reviewTier": "operational",
+      "question": "Estimate Customer deposit liability and document the basis.",
+      "answer": "€60,000 plus €30,000 remains due in performance as €90,000 contract liabilities.",
+      "evidence": [
+        "E02:DEP-NB and DEP-FF2",
+        "E04:p. 2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D082",
+      "category": "estimation",
+      "reviewTier": "operational",
+      "question": "Estimate PPE closing cost and document the basis.",
+      "answer": "€180,000 opening PPE cost plus €60,000 and €20,000 additions equals €260,000 closing cost. Repair excluded.",
+      "evidence": [
+        "E06:p. 2",
+        "E08:Assets rows 4–7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D083",
+      "category": "estimation",
+      "reviewTier": "operational",
+      "question": "Estimate Accumulated depreciation and document the basis.",
+      "answer": "€45,000 opening plus €24,000 period estimate equals €69,000 closing accumulated depreciation. Confirm against detailed asset lives.",
+      "evidence": [
+        "E08:Assets rows 4 and 8"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "D084",
+      "category": "estimation",
+      "reviewTier": "operational",
+      "question": "Estimate Supplier payable and document the basis.",
+      "answer": "€126,000 externally confirmed. Implied €45,000 opening plus €459,000 received less €378,000 paid.",
+      "evidence": [
+        "E02:supplier debit lines",
+        "E06:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D085",
+      "category": "estimation",
+      "reviewTier": "operational",
+      "question": "Estimate Closing loan and document the basis.",
+      "answer": "€100,000 opening plus €50,000 advanced less €19,000 principal repayments leaves €131,000. Current portion remains unverified.",
+      "evidence": [
+        "E02:LOAN-ADV and PRINCIPAL",
+        "E09:p. 1",
+        "E11:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D086",
+      "category": "estimation",
+      "reviewTier": "operational",
+      "question": "Estimate Physical COGS and document the basis.",
+      "answer": "€405,000 explicit product consumption, separate from €22,000 loss. A verified usable count of €121,000 implies €396,000 consumed if other movements hold.",
+      "evidence": [
+        "E05:pp. 1–2",
+        "E06:p. 1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "D087",
+      "category": "estimation",
+      "reviewTier": "operational",
+      "question": "Estimate Service direct payroll and document the basis.",
+      "answer": "€80,000 staff expense directly attributable to paying events. €75,000 employer cash component included in combined payroll.",
+      "evidence": [
+        "E07:Payroll row 4",
+        "E02:PAYROLL"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D088",
+      "category": "estimation",
+      "reviewTier": "operational",
+      "question": "Estimate Owner distributions and document the basis.",
+      "answer": "€110,000 total distributions = €70,000 villa + €40,000 other card. The founder bonus amount has no additional cash or authorized payroll basis.",
+      "evidence": [
+        "E02:VILLA and OWNERCARD",
+        "E07:Payroll row 8",
+        "E09:p. 1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "D089",
+      "category": "estimation",
+      "reviewTier": "operational",
+      "question": "Estimate Net profit and document the basis.",
+      "answer": "€65,000 provisional net profit = €960,000 delivered revenue less €895,000 evidenced costs. €74,000 if the inventory difference is confirmed as lower consumption. Insurance remains unquantified.",
+      "evidence": [
+        "E01:Management P&L",
+        "E03:CRM Export",
+        "E05:pp. 1–2",
+        "E06:p. 1",
+        "E07:Payroll",
+        "E08:Assets",
+        "E09:pp. 1–2",
+        "E11:p. 1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "D090",
+      "category": "estimation",
+      "reviewTier": "operational",
+      "question": "Estimate Closing cash and document the basis.",
+      "answer": "€60,000 closing bank cash. Cash-flow change is −€20,000 and independent bank confirmation agrees.",
+      "evidence": [
+        "E02:OPEN to OWNERCARD",
+        "E11:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D091",
+      "category": "board_decision",
+      "reviewTier": "material_judgment",
+      "question": "Approve corrected accounts before valuation",
+      "answer": "Accept €65,000 profit accounts for turnaround monitoring. Defer final approval for valuation.",
+      "evidence": [
+        "E02:closing bank",
+        "E05:pp. 1–2",
+        "E06:p. 1",
+        "E08:Assets",
+        "E09:pp. 1–2",
+        "E11:p. 1"
+      ],
+      "confidence": "medium",
+      "aiProposal": "Approve the reconciled reconstruction as the basis for board review and keep final valuation approval contingent on resolving the €9,000 inventory bridge, checking opening balances against an opening trial balance, obtaining debt maturity and reviewing working-capital risk. Base accounts show €74,000 profit, €60,000 cash and €134,000 equity. Document the legal range and disposal uncertainty (02 bank, 05 pp.1–2, 06 p.1, 09 pp.1–2, 11 p.1).",
+      "independentChallenge": "Accept the reconstruction as provisional for turnaround decisions and defer final valuation approval until the €9,000 inventory discrepancy, conflicting supplier evidence/implied €45,000 opening AP, insurance documentation, loan maturity and detail behind depreciation have been checked. The base case reconciles €65,000 net profit, €60,000 confirmed bank balance and €125,000 inferred closing equity. Keep a weekly 13-week forecast and check the €90,000 September event commitments before assuming that advances are available to service other debts.",
+      "studentReasoning": "Both reviews recommend a hold, but I use the lower supported movement result. Inventory, insurance, opening balances and financing terms remain open. Board acceptance for monitoring is not a journal entry.",
+      "statementEffect": {
+        "profit": 0,
+        "cash": 0,
+        "assets": 0,
+        "liabilities": 0,
+        "equity": 0
+      },
+      "changedFromAI": true,
+      "agentDisagreement": true
+    },
+    {
+      "id": "D092",
+      "category": "board_decision",
+      "reviewTier": "operational",
+      "question": "Freeze owner-card access",
+      "answer": "Freeze owner cards immediately. Remove former signatories, require dual approval and preserve card and receipt records.",
+      "evidence": [
+        "E02:VILLA and OWNERCARD",
+        "E09:p. 1",
+        "E10:p. 2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D093",
+      "category": "board_decision",
+      "reviewTier": "operational",
+      "question": "Move September deposits to contract liabilities",
+      "answer": "Post €90,000 to contract liabilities and release each amount when the corresponding booking is delivered.",
+      "evidence": [
+        "E02:DEP-NB and DEP-FF2",
+        "E04:p. 2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D094",
+      "category": "board_decision",
+      "reviewTier": "operational",
+      "question": "Begin weekly 13-week cash forecast",
+      "answer": "Start a weekly rolling 13-week forecast with customer collections, September fulfillment, supplier and payroll timing, debt, and legal/disposal sensitivities.",
+      "evidence": [
+        "E02:closing bank",
+        "E04:p. 2",
+        "E06:p. 1",
+        "E09:pp. 1–2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D095",
+      "category": "board_decision",
+      "reviewTier": "operational",
+      "question": "Stop credit sales to insolvent/high-risk customers",
+      "answer": "Stop new unsecured credit for insolvent or high-risk counterparties. Add credit limits and collections escalation.",
+      "evidence": [
+        "E03:WEB-NCB",
+        "E04:R-17",
+        "E11:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D096",
+      "category": "board_decision",
+      "reviewTier": "operational",
+      "question": "Dispose of damaged stock",
+      "answer": "Quarantine and arrange authorized disposal of the damaged goods. Retain disposal records and forecast the quoted €2,000 cash cost.",
+      "evidence": [
+        "E05:pp. 1–2",
+        "E11:p. 1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D097",
+      "category": "board_decision",
+      "reviewTier": "operational",
+      "question": "Investigate management override and duplicate sources",
+      "answer": "Preserve source data, trace duplicate entries and suspect journals, require approvals and report results to the board.",
+      "evidence": [
+        "E01:Management P&L",
+        "E03:CRM Export",
+        "E07:Payroll row 8",
+        "E10:pp. 1–3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "D098",
+      "category": "board_decision",
+      "reviewTier": "operational",
+      "question": "Renegotiate supplier terms",
+      "answer": "Negotiate terms using confirmed €126,000 AP, supplier criticality and the weekly forecast. Prioritize vendors needed for contracted delivery.",
+      "evidence": [
+        "E02:closing bank",
+        "E06:p. 1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "D099",
+      "category": "board_decision",
+      "reviewTier": "operational",
+      "question": "Continue core Finally Single and event operations",
+      "answer": "Continue core Finally Single and contracted events subject to margin, cash and fulfillment controls. Do not expand Never Call Back before testing margins and collection performance.",
+      "evidence": [
+        "E02:bank cash",
+        "E03:CRM Export",
+        "E04:contract acceptance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "D100",
+      "category": "board_decision",
+      "reviewTier": "material_judgment",
+      "question": "Use claimed management profit for earn-out",
+      "answer": "Reject €312,000 management profit for earn-out. The provisional gap is €247,000.",
+      "evidence": [
+        "E01:Management P&L rows 4–8",
+        "E04:p. 2",
+        "E09:p. 1",
+        "E11:p. 1"
+      ],
+      "confidence": "high",
+      "aiProposal": "Reject the €312,000 management profit as an earn-out metric. It includes €90,000 of undelivered September events and a €50,000 repayable advance as income, and the expense totals are approximate and omit supported losses and accruals. The reconstructed base is €74,000, a €238,000 difference, subject to the case uncertainties and the actual earn-out contract (01 Management P&L rows 4–8, 04 p.2, 09 pp.1–2, 11 p.1).",
+      "independentChallenge": "Reject the €312,000 management profit as an earn-out input. It includes €90,000 unearned deposits and €50,000 borrowing, and reported materials/wages plus other expenses of €788,000 are €107,000 below the reconstruction's €895,000. Base corrected profit is €65,000, an overstatement of €247,000 even before material uncertainties are cleared. Lock the earn-out calculation until the corrected basis is approved.",
+      "studentReasoning": "I reconcile €90,000 in deposits, €50,000 borrowing and €107,000 understated costs against management’s claim. Both reviewers reject the metric. I use the €65,000 base for comparison and make no earn-out posting.",
+      "statementEffect": {
+        "profit": 0,
+        "cash": 0,
+        "assets": 0,
+        "liabilities": 0,
+        "equity": 0
+      },
+      "changedFromAI": true,
+      "agentDisagreement": true
+    }
+  ],
+  "schedules": {
+    "revenueAndReceivables": {
+      "title": "Revenue and receivables",
+      "detail": [
+        {
+          "customer": "NorthStar Events",
+          "invoice": "INV-26012",
+          "cutoff": "Accepted 12 February",
+          "revenue": 180000,
+          "collections": 180000,
+          "grossAR": 0,
+          "impairment": 0,
+          "netAR": 0,
+          "evidence": [
+            "E03:INV-26012",
+            "E02:RCPT-NS",
+            "E04:p. 1"
+          ]
+        },
+        {
+          "customer": "Freedom Festivals",
+          "invoice": "INV-26031",
+          "cutoff": "Accepted 18 March",
+          "revenue": 200000,
+          "collections": 142000,
+          "grossAR": 58000,
+          "impairment": 0,
+          "netAR": 58000,
+          "evidence": [
+            "E03:INV-26031",
+            "E02:RCPT-FF",
+            "E04:p. 1"
+          ]
+        },
+        {
+          "customer": "Phoenix HR",
+          "invoice": "INV-26047",
+          "cutoff": "Completed 29 April",
+          "revenue": 100000,
+          "collections": 70000,
+          "grossAR": 30000,
+          "impairment": 0,
+          "netAR": 30000,
+          "evidence": [
+            "E03:INV-26047",
+            "E02:RCPT-PHX",
+            "E04:p. 1"
+          ]
+        },
+        {
+          "customer": "Liberty Hotels",
+          "invoice": "INV-26063",
+          "cutoff": "Delivered and accepted 20 June",
+          "revenue": 120000,
+          "collections": 95000,
+          "grossAR": 25000,
+          "impairment": 0,
+          "netAR": 25000,
+          "evidence": [
+            "E03:INV-26063",
+            "E02:RCPT-LIB",
+            "E04:p. 1"
+          ]
+        },
+        {
+          "customer": "Finally Single web",
+          "invoice": "WEB-FSB",
+          "cutoff": "Delivered Jan–Aug per CRM",
+          "revenue": 270000,
+          "collections": 250000,
+          "grossAR": 20000,
+          "impairment": 0,
+          "netAR": 20000,
+          "evidence": [
+            "E03:WEB-FSB",
+            "E02:PLAT-FSB"
+          ]
+        },
+        {
+          "customer": "Never Call Back web",
+          "invoice": "WEB-NCB",
+          "cutoff": "Delivered Jan–Aug per CRM",
+          "revenue": 90000,
+          "collections": 37000,
+          "grossAR": 53000,
+          "impairment": 18000,
+          "netAR": 35000,
+          "evidence": [
+            "E03:WEB-NCB",
+            "E02:PLAT-NCB",
+            "E04:R-17",
+            "E11:p. 1"
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "label": "Opening receivables, implied",
+          "amount": 35000,
+          "basis": "Opening AR receipt and complete case reconciliation",
+          "evidence": [
+            "E02:RCPT-001",
+            "E03"
+          ],
+          "total": false
+        },
+        {
+          "label": "Delivered revenue",
+          "amount": 960000,
+          "basis": "Six recognized sales streams",
+          "evidence": [
+            "E03",
+            "E04"
+          ],
+          "total": false
+        },
+        {
+          "label": "Total receivables collections",
+          "amount": -809000,
+          "basis": "Opening and current sales collections",
+          "evidence": [
+            "E02"
+          ],
+          "total": false
+        },
+        {
+          "label": "Closing receivables, gross",
+          "amount": 186000,
+          "basis": "Named invoices and web platforms",
+          "evidence": [
+            "E03"
+          ],
+          "total": true
+        },
+        {
+          "label": "R-17 impairment",
+          "amount": -18000,
+          "basis": "Included within WEB-NCB gross",
+          "evidence": [
+            "E03",
+            "E04",
+            "E11"
+          ],
+          "total": false
+        },
+        {
+          "label": "Closing receivables, net",
+          "amount": 168000,
+          "basis": "Closing gross less impairment",
+          "evidence": [],
+          "total": true
+        },
+        {
+          "label": "Customer cash including deposits",
+          "amount": 899000,
+          "basis": "Receivables collections plus €90k advances",
+          "evidence": [
+            "E02"
+          ],
+          "total": true
+        }
+      ]
+    },
+    "inventoryAndCOGS": {
+      "title": "Inventory and materials",
+      "detail": [
+        {
+          "supplier": "BoxWorks",
+          "purchases": 130000,
+          "cashPaid": 105000,
+          "closingPayable": 25000,
+          "openingPayable": 0,
+          "evidence": [
+            "E06:p. 1",
+            "E02:SUP-BOX"
+          ]
+        },
+        {
+          "supplier": "Glass & Drama",
+          "purchases": 120000,
+          "cashPaid": 92000,
+          "closingPayable": 28000,
+          "openingPayable": 0,
+          "evidence": [
+            "E06:p. 1",
+            "E02:SUP-GLS"
+          ]
+        },
+        {
+          "supplier": "Print Again",
+          "purchases": 95000,
+          "cashPaid": 81000,
+          "closingPayable": 14000,
+          "openingPayable": 0,
+          "evidence": [
+            "E06:p. 1",
+            "E02:SUP-PRT"
+          ]
+        },
+        {
+          "supplier": "Event Things Europe",
+          "purchases": 114000,
+          "cashPaid": 100000,
+          "closingPayable": 59000,
+          "openingPayable": 45000,
+          "evidence": [
+            "E06:p. 1",
+            "E02:SUP-EVT"
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "label": "Opening inventory",
+          "amount": 80000,
+          "basis": "Movement schedule",
+          "evidence": [
+            "E05:p.2"
+          ],
+          "total": false
+        },
+        {
+          "label": "Supported purchases",
+          "amount": 459000,
+          "basis": "Received before cut-off",
+          "evidence": [
+            "E06:p.1"
+          ],
+          "total": false
+        },
+        {
+          "label": "Delivered-product materials consumed",
+          "amount": -405000,
+          "basis": "Separate documented cost of valid sales",
+          "evidence": [
+            "E05:p.2"
+          ],
+          "total": false
+        },
+        {
+          "label": "Inventory before write-down",
+          "amount": 134000,
+          "basis": "80 + 459 − 405",
+          "evidence": [],
+          "total": true
+        },
+        {
+          "label": "Damaged inventory write-down",
+          "amount": -22000,
+          "basis": "Full carrying amount, nil saleable value",
+          "evidence": [
+            "E05",
+            "E11"
+          ],
+          "total": false
+        },
+        {
+          "label": "Provisional closing inventory",
+          "amount": 112000,
+          "basis": "Movement basis retained pending count reconciliation",
+          "evidence": [],
+          "total": true
+        },
+        {
+          "label": "Usable inventory in count",
+          "amount": 121000,
+          "basis": "€79k Finally Single plus €42k Never Call Back",
+          "evidence": [
+            "E05:p.1"
+          ],
+          "total": false
+        },
+        {
+          "label": "Count exceeds movement basis",
+          "amount": 9000,
+          "basis": "Open reconciling difference, absent a verified cause",
+          "evidence": [
+            "E05",
+            "E06"
+          ],
+          "total": false
+        },
+        {
+          "label": "Opening supplier payables, implied",
+          "amount": 45000,
+          "basis": "Closing payables plus cash paid less receipts",
+          "evidence": [
+            "E02",
+            "E06"
+          ],
+          "total": false
+        },
+        {
+          "label": "Supplier cash payments",
+          "amount": -378000,
+          "basis": "Four bank debits",
+          "evidence": [
+            "E02"
+          ],
+          "total": false
+        },
+        {
+          "label": "Closing supplier payables",
+          "amount": 126000,
+          "basis": "Independent confirmations",
+          "evidence": [
+            "E06"
+          ],
+          "total": true
+        }
+      ]
+    },
+    "payroll": {
+      "title": "Payroll and accruals",
+      "detail": [
+        {
+          "department": "Event delivery staff",
+          "classification": "Direct service cost",
+          "expense": 80000,
+          "cashPaid": 75000,
+          "accrualMovement": 5000,
+          "evidence": [
+            "E07:Payroll rows 4–7",
+            "E02:PAYROLL"
+          ]
+        },
+        {
+          "department": "Sales and partnerships",
+          "classification": "Operating expense",
+          "expense": 72000,
+          "cashPaid": 68000,
+          "accrualMovement": 4000,
+          "evidence": [
+            "E07:Payroll rows 4–7",
+            "E02:PAYROLL"
+          ]
+        },
+        {
+          "department": "Office and finance",
+          "classification": "Operating expense",
+          "expense": 96000,
+          "cashPaid": 88000,
+          "accrualMovement": 8000,
+          "evidence": [
+            "E07:Payroll rows 4–7",
+            "E02:PAYROLL"
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "label": "Opening payroll payable",
+          "amount": 15000,
+          "basis": "Payroll schedule",
+          "evidence": [
+            "E07"
+          ],
+          "total": false
+        },
+        {
+          "label": "Payroll earned",
+          "amount": 248000,
+          "basis": "€80k direct and €168k operating",
+          "evidence": [
+            "E07"
+          ],
+          "total": false
+        },
+        {
+          "label": "Payroll paid",
+          "amount": -231000,
+          "basis": "Combined Jan–Aug bank debit",
+          "evidence": [
+            "E02:PAYROLL"
+          ],
+          "total": false
+        },
+        {
+          "label": "Closing payroll payable",
+          "amount": 32000,
+          "basis": "Opening plus expense less cash",
+          "evidence": [],
+          "total": true
+        }
+      ]
+    },
+    "operatingExpenses": {
+      "title": "Operating expenses",
+      "rows": [
+        {
+          "label": "Sales and partnerships payroll",
+          "amount": -72000,
+          "basis": "Commercial staff",
+          "evidence": [
+            "E07"
+          ],
+          "total": false
+        },
+        {
+          "label": "Office and finance payroll",
+          "amount": -96000,
+          "basis": "Administrative staff",
+          "evidence": [
+            "E07"
+          ],
+          "total": false
+        },
+        {
+          "label": "Rent",
+          "amount": -48000,
+          "basis": "Bank debit and available case support",
+          "evidence": [
+            "E02:RENT"
+          ],
+          "total": false
+        },
+        {
+          "label": "Marketing",
+          "amount": -55000,
+          "basis": "Bank debit and available case support",
+          "evidence": [
+            "E02:MKT"
+          ],
+          "total": false
+        },
+        {
+          "label": "Software",
+          "amount": -16000,
+          "basis": "Bank debit and available case support",
+          "evidence": [
+            "E02:SOFT"
+          ],
+          "total": false
+        },
+        {
+          "label": "Utilities",
+          "amount": -12000,
+          "basis": "Bank debit and available case support",
+          "evidence": [
+            "E02:UTIL"
+          ],
+          "total": false
+        },
+        {
+          "label": "Repairs",
+          "amount": -10000,
+          "basis": "Bank debit and available case support",
+          "evidence": [
+            "E02:REPAIR",
+            "E06:R-771"
+          ],
+          "total": false
+        },
+        {
+          "label": "Depreciation",
+          "amount": -24000,
+          "basis": "Independent period estimate",
+          "evidence": [
+            "E08"
+          ],
+          "total": false
+        },
+        {
+          "label": "Receivables impairment",
+          "amount": -18000,
+          "basis": "R-17, no expected recovery",
+          "evidence": [
+            "E04",
+            "E11"
+          ],
+          "total": false
+        },
+        {
+          "label": "Damaged inventory write-down",
+          "amount": -22000,
+          "basis": "Zero saleable value",
+          "evidence": [
+            "E05",
+            "E11"
+          ],
+          "total": false
+        },
+        {
+          "label": "Employee claim provision",
+          "amount": -25000,
+          "basis": "Best estimate from counsel",
+          "evidence": [
+            "E09",
+            "E11"
+          ],
+          "total": false
+        },
+        {
+          "label": "Operating profit",
+          "amount": 77000,
+          "basis": "Gross profit less operating expenses",
+          "evidence": [],
+          "total": true
+        },
+        {
+          "label": "Insurance expense / prepaid movement",
+          "amount": null,
+          "basis": "Policy, opening prepaid amount, premium and coverage dates absent.",
+          "evidence": [],
+          "total": false
+        },
+        {
+          "label": "Total quantified operating expenses",
+          "amount": 398000,
+          "basis": "Expense magnitude, excludes financing interest",
+          "evidence": [],
+          "total": true
+        }
+      ]
+    },
+    "ppeAndDepreciation": {
+      "title": "PPE and depreciation",
+      "rows": [
+        {
+          "label": "Opening PPE cost",
+          "amount": 180000,
+          "basis": "Asset register",
+          "evidence": [
+            "E08"
+          ],
+          "total": false
+        },
+        {
+          "label": "Packaging machine",
+          "amount": 60000,
+          "basis": "A-910, installed 10 May",
+          "evidence": [
+            "E02",
+            "E06",
+            "E08"
+          ],
+          "total": false
+        },
+        {
+          "label": "Photo booth",
+          "amount": 20000,
+          "basis": "P-404, available 10 May",
+          "evidence": [
+            "E02",
+            "E06",
+            "E08"
+          ],
+          "total": false
+        },
+        {
+          "label": "Closing cost",
+          "amount": 260000,
+          "basis": "Opening cost plus additions",
+          "evidence": [],
+          "total": true
+        },
+        {
+          "label": "Opening accumulated depreciation",
+          "amount": 45000,
+          "basis": "Asset register",
+          "evidence": [
+            "E08"
+          ],
+          "total": false
+        },
+        {
+          "label": "Period depreciation",
+          "amount": 24000,
+          "basis": "Independent aggregate estimate",
+          "evidence": [
+            "E08"
+          ],
+          "total": false
+        },
+        {
+          "label": "Closing accumulated depreciation",
+          "amount": 69000,
+          "basis": "Opening balance plus period charge",
+          "evidence": [],
+          "total": true
+        },
+        {
+          "label": "Closing net PPE",
+          "amount": 191000,
+          "basis": "Closing cost less accumulated depreciation",
+          "evidence": [],
+          "total": true
+        },
+        {
+          "label": "Repairs excluded from PPE",
+          "amount": 10000,
+          "basis": "R-771 restored normal output",
+          "evidence": [
+            "E06",
+            "E02"
+          ],
+          "total": false
+        }
+      ]
+    },
+    "debtAndInterest": {
+      "title": "Debt and interest",
+      "rows": [
+        {
+          "label": "Opening loan",
+          "amount": 100000,
+          "basis": "Bank confirmation",
+          "evidence": [
+            "E09"
+          ],
+          "total": false
+        },
+        {
+          "label": "Advance",
+          "amount": 50000,
+          "basis": "Bank receipt under loan agreement",
+          "evidence": [
+            "E02",
+            "E09"
+          ],
+          "total": false
+        },
+        {
+          "label": "Repayments",
+          "amount": -19000,
+          "basis": "Bank debit",
+          "evidence": [
+            "E02",
+            "E09"
+          ],
+          "total": false
+        },
+        {
+          "label": "Closing loan",
+          "amount": 131000,
+          "basis": "Agrees with external confirmation",
+          "evidence": [
+            "E11"
+          ],
+          "total": true
+        },
+        {
+          "label": "Interest incurred",
+          "amount": 12000,
+          "basis": "Loan schedule",
+          "evidence": [
+            "E09"
+          ],
+          "total": false
+        },
+        {
+          "label": "Interest paid",
+          "amount": -10000,
+          "basis": "Bank debit",
+          "evidence": [
+            "E02"
+          ],
+          "total": false
+        },
+        {
+          "label": "Closing accrued interest",
+          "amount": 2000,
+          "basis": "Bank confirmation",
+          "evidence": [
+            "E11"
+          ],
+          "total": true
+        }
+      ]
+    },
+    "equityAndDistributions": {
+      "title": "Equity and distributions",
+      "rows": [
+        {
+          "label": "Opening assets",
+          "amount": 330000,
+          "basis": "Cash 80 + AR 35 + inventory 80 + net PPE 135",
+          "evidence": [
+            "E02",
+            "E05",
+            "E08"
+          ],
+          "total": false
+        },
+        {
+          "label": "Opening liabilities",
+          "amount": 160000,
+          "basis": "AP 45 + accrued payroll 15 + debt 100",
+          "evidence": [
+            "E02",
+            "E06",
+            "E07",
+            "E09"
+          ],
+          "total": false
+        },
+        {
+          "label": "Opening equity",
+          "amount": 170000,
+          "basis": "Opening assets less opening liabilities",
+          "evidence": [],
+          "total": true
+        },
+        {
+          "label": "Period net profit",
+          "amount": 65000,
+          "basis": "Profit and loss statement",
+          "evidence": [],
+          "total": false
+        },
+        {
+          "label": "Villa reservation",
+          "amount": -70000,
+          "basis": "Personal owner distribution",
+          "evidence": [
+            "E02:VILLA",
+            "E09"
+          ],
+          "total": false
+        },
+        {
+          "label": "Other owner card",
+          "amount": -40000,
+          "basis": "No business or remuneration support",
+          "evidence": [
+            "E02:OWNERCARD",
+            "E07",
+            "E09"
+          ],
+          "total": false
+        },
+        {
+          "label": "Closing equity",
+          "amount": 125000,
+          "basis": "Equity roll-forward",
+          "evidence": [],
+          "total": true
+        }
+      ]
+    }
+  },
+  "statements": {
+    "profitAndLoss": {
+      "title": "Profit and loss",
+      "rows": [
+        {
+          "label": "Delivered revenue",
+          "amount": 960000,
+          "basis": "Revenue and receivables schedule",
+          "evidence": [
+            "E03",
+            "E04"
+          ],
+          "total": false
+        },
+        {
+          "label": "Physical product materials consumed",
+          "amount": -405000,
+          "basis": "Documented consumption",
+          "evidence": [
+            "E05"
+          ],
+          "total": false
+        },
+        {
+          "label": "Direct event payroll",
+          "amount": -80000,
+          "basis": "Event delivery staff",
+          "evidence": [
+            "E07"
+          ],
+          "total": false
+        },
+        {
+          "label": "Gross profit",
+          "amount": 475000,
+          "basis": "Delivered revenue less direct costs",
+          "evidence": [],
+          "total": true
+        },
+        {
+          "label": "Sales and partnerships payroll",
+          "amount": -72000,
+          "basis": "Commercial staff",
+          "evidence": [
+            "E07"
+          ],
+          "total": false
+        },
+        {
+          "label": "Office and finance payroll",
+          "amount": -96000,
+          "basis": "Administrative staff",
+          "evidence": [
+            "E07"
+          ],
+          "total": false
+        },
+        {
+          "label": "Rent",
+          "amount": -48000,
+          "basis": "Bank debit and available case support",
+          "evidence": [
+            "E02:RENT"
+          ],
+          "total": false
+        },
+        {
+          "label": "Marketing",
+          "amount": -55000,
+          "basis": "Bank debit and available case support",
+          "evidence": [
+            "E02:MKT"
+          ],
+          "total": false
+        },
+        {
+          "label": "Software",
+          "amount": -16000,
+          "basis": "Bank debit and available case support",
+          "evidence": [
+            "E02:SOFT"
+          ],
+          "total": false
+        },
+        {
+          "label": "Utilities",
+          "amount": -12000,
+          "basis": "Bank debit and available case support",
+          "evidence": [
+            "E02:UTIL"
+          ],
+          "total": false
+        },
+        {
+          "label": "Repairs",
+          "amount": -10000,
+          "basis": "Bank debit and available case support",
+          "evidence": [
+            "E02:REPAIR",
+            "E06:R-771"
+          ],
+          "total": false
+        },
+        {
+          "label": "Depreciation",
+          "amount": -24000,
+          "basis": "Independent period estimate",
+          "evidence": [
+            "E08"
+          ],
+          "total": false
+        },
+        {
+          "label": "Receivables impairment",
+          "amount": -18000,
+          "basis": "R-17, no expected recovery",
+          "evidence": [
+            "E04",
+            "E11"
+          ],
+          "total": false
+        },
+        {
+          "label": "Damaged inventory write-down",
+          "amount": -22000,
+          "basis": "Zero saleable value",
+          "evidence": [
+            "E05",
+            "E11"
+          ],
+          "total": false
+        },
+        {
+          "label": "Employee claim provision",
+          "amount": -25000,
+          "basis": "Best estimate from counsel",
+          "evidence": [
+            "E09",
+            "E11"
+          ],
+          "total": false
+        },
+        {
+          "label": "Operating profit",
+          "amount": 77000,
+          "basis": "Gross profit less operating expenses",
+          "evidence": [],
+          "total": true
+        },
+        {
+          "label": "Interest expense",
+          "amount": -12000,
+          "basis": "Loan schedule",
+          "evidence": [
+            "E09"
+          ],
+          "total": false
+        },
+        {
+          "label": "Net profit",
+          "amount": 65000,
+          "basis": "Before any unsupported insurance adjustment",
+          "evidence": [],
+          "total": true
+        }
+      ],
+      "note": "Jan–Aug 2026. EUR. VAT and corporate income tax are outside the case. Insurance is unquantifiable."
+    },
+    "cashFlow": {
+      "title": "Cash flow statement",
+      "rows": [
+        {
+          "label": "Opening cash",
+          "amount": 80000,
+          "basis": "Bank export opening balance",
+          "evidence": [
+            "E02:OPEN"
+          ],
+          "total": true
+        },
+        {
+          "label": "Current-period customer collections",
+          "amount": 774000,
+          "basis": "Six delivered sales streams",
+          "evidence": [
+            "E02",
+            "E03"
+          ],
+          "total": false
+        },
+        {
+          "label": "Opening receivable collection",
+          "amount": 35000,
+          "basis": "Old customer settlement",
+          "evidence": [
+            "E02:RCPT-001"
+          ],
+          "total": false
+        },
+        {
+          "label": "September customer advances",
+          "amount": 90000,
+          "basis": "Two undelivered jobs",
+          "evidence": [
+            "E02",
+            "E04"
+          ],
+          "total": false
+        },
+        {
+          "label": "Payments to suppliers",
+          "amount": -378000,
+          "basis": "Four supplier bank debits",
+          "evidence": [
+            "E02",
+            "E06"
+          ],
+          "total": false
+        },
+        {
+          "label": "Employee payments",
+          "amount": -231000,
+          "basis": "Combined payroll debit",
+          "evidence": [
+            "E02:PAYROLL",
+            "E07"
+          ],
+          "total": false
+        },
+        {
+          "label": "Other operating payments",
+          "amount": -141000,
+          "basis": "Rent, marketing, software, utilities and repair",
+          "evidence": [
+            "E02",
+            "E06"
+          ],
+          "total": false
+        },
+        {
+          "label": "Interest paid",
+          "amount": -10000,
+          "basis": "Operating classification used consistently in this case",
+          "evidence": [
+            "E02:INT",
+            "E09"
+          ],
+          "total": false
+        },
+        {
+          "label": "Net cash from operations",
+          "amount": 139000,
+          "basis": "Direct method",
+          "evidence": [],
+          "total": true
+        },
+        {
+          "label": "Equipment purchases / net investing cash",
+          "amount": -80000,
+          "basis": "Packaging machine and photo booth",
+          "evidence": [
+            "E02",
+            "E06"
+          ],
+          "total": true
+        },
+        {
+          "label": "Loan proceeds",
+          "amount": 50000,
+          "basis": "Bank advance",
+          "evidence": [
+            "E02:LOAN-ADV",
+            "E09"
+          ],
+          "total": false
+        },
+        {
+          "label": "Principal repaid",
+          "amount": -19000,
+          "basis": "Debt repayment",
+          "evidence": [
+            "E02:PRINCIPAL",
+            "E09"
+          ],
+          "total": false
+        },
+        {
+          "label": "Owner distributions",
+          "amount": -110000,
+          "basis": "Villa and other owner card debits",
+          "evidence": [
+            "E02",
+            "E07",
+            "E09"
+          ],
+          "total": false
+        },
+        {
+          "label": "Net financing cash",
+          "amount": -79000,
+          "basis": "Debt and owner cash movements",
+          "evidence": [],
+          "total": true
+        },
+        {
+          "label": "Net change in cash",
+          "amount": -20000,
+          "basis": "Operating + investing + financing",
+          "evidence": [],
+          "total": true
+        },
+        {
+          "label": "Closing cash",
+          "amount": 60000,
+          "basis": "Agrees to bank export and confirmation",
+          "evidence": [
+            "E02",
+            "E11"
+          ],
+          "total": true
+        }
+      ]
+    },
+    "balanceSheet": {
+      "title": "Balance sheet",
+      "rows": [
+        {
+          "label": "Cash",
+          "amount": 60000,
+          "basis": "Bank confirmation",
+          "evidence": [
+            "E11"
+          ],
+          "total": false
+        },
+        {
+          "label": "Trade and platform receivables, net",
+          "amount": 168000,
+          "basis": "€186k gross less €18k impairment",
+          "evidence": [
+            "E03",
+            "E04",
+            "E11"
+          ],
+          "total": false
+        },
+        {
+          "label": "Inventory",
+          "amount": 112000,
+          "basis": "Provisional roll-forward basis. €9k count difference is unresolved.",
+          "evidence": [
+            "E05",
+            "E06"
+          ],
+          "total": false
+        },
+        {
+          "label": "Total current assets",
+          "amount": 340000,
+          "basis": "Supported current assets",
+          "evidence": [],
+          "total": true
+        },
+        {
+          "label": "PPE, net",
+          "amount": 191000,
+          "basis": "Cost less accumulated depreciation",
+          "evidence": [
+            "E06",
+            "E08"
+          ],
+          "total": false
+        },
+        {
+          "label": "Total assets",
+          "amount": 531000,
+          "basis": "Current assets plus PPE",
+          "evidence": [],
+          "total": true
+        },
+        {
+          "label": "Trade payables",
+          "amount": 126000,
+          "basis": "Supplier confirmations",
+          "evidence": [
+            "E06"
+          ],
+          "total": false
+        },
+        {
+          "label": "Accrued payroll",
+          "amount": 32000,
+          "basis": "Opening accrual plus expense less cash",
+          "evidence": [
+            "E02",
+            "E07"
+          ],
+          "total": false
+        },
+        {
+          "label": "Contract liabilities",
+          "amount": 90000,
+          "basis": "September advances",
+          "evidence": [
+            "E02",
+            "E04"
+          ],
+          "total": false
+        },
+        {
+          "label": "Accrued interest",
+          "amount": 2000,
+          "basis": "External bank confirmation",
+          "evidence": [
+            "E11"
+          ],
+          "total": false
+        },
+        {
+          "label": "Employee claim provision",
+          "amount": 25000,
+          "basis": "Best estimate. Timing to be confirmed.",
+          "evidence": [
+            "E09",
+            "E11"
+          ],
+          "total": false
+        },
+        {
+          "label": "Bank borrowing",
+          "amount": 131000,
+          "basis": "Maturity split unavailable",
+          "evidence": [
+            "E09",
+            "E11"
+          ],
+          "total": false
+        },
+        {
+          "label": "Total liabilities",
+          "amount": 406000,
+          "basis": "Operating liabilities and debt",
+          "evidence": [],
+          "total": true
+        },
+        {
+          "label": "Opening equity",
+          "amount": 170000,
+          "basis": "Opening net assets on supported balance set",
+          "evidence": [],
+          "total": true
+        },
+        {
+          "label": "Net profit",
+          "amount": 65000,
+          "basis": "Profit and loss statement",
+          "evidence": [],
+          "total": false
+        },
+        {
+          "label": "Owner distributions",
+          "amount": -110000,
+          "basis": "Villa and owner card payments",
+          "evidence": [
+            "E02",
+            "E09"
+          ],
+          "total": false
+        },
+        {
+          "label": "Closing equity",
+          "amount": 125000,
+          "basis": "Opening equity plus profit less distributions",
+          "evidence": [],
+          "total": true
+        },
+        {
+          "label": "Liabilities and equity",
+          "amount": 531000,
+          "basis": "Agrees to total assets",
+          "evidence": [],
+          "total": true
+        }
+      ],
+      "note": "31 August 2026. Bank maturity and claim timing require confirmation. Equity is presented in aggregate."
+    }
+  },
+  "reconciliations": [
+    {
+      "label": "Accounting equation",
+      "actual": 531000,
+      "expected": 531000,
+      "difference": 0,
+      "formula": "Total assets = total liabilities + equity",
+      "evidence": [
+        "E02",
+        "E03",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E11"
+      ],
+      "status": "pass"
+    },
+    {
+      "label": "Bank and cash flow",
+      "actual": 60000,
+      "expected": 60000,
+      "difference": 0,
+      "formula": "€80k + €139k − €80k − €79k = €60k, also externally confirmed",
+      "evidence": [
+        "E02",
+        "E11"
+      ],
+      "status": "pass"
+    },
+    {
+      "label": "Direct / indirect operating cash",
+      "actual": 139000,
+      "expected": 139000,
+      "difference": 0,
+      "formula": "€65k + 24 + 25 − 133 − 32 + 81 + 17 + 90 + 2 = €139k. Net working-capital changes already include stock and AR losses.",
+      "evidence": [
+        "E02",
+        "E03",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E11"
+      ],
+      "status": "pass"
+    },
+    {
+      "label": "Revenue to receivables",
+      "actual": 168000,
+      "expected": 168000,
+      "difference": 0,
+      "formula": "€35k + 960 − 809 − 18 = €168k",
+      "evidence": [
+        "E02",
+        "E03",
+        "E04",
+        "E11"
+      ],
+      "status": "pass"
+    },
+    {
+      "label": "Inventory movement",
+      "actual": 112000,
+      "expected": 112000,
+      "difference": 0,
+      "formula": "€80k + 459 − 405 − 22 = €112k provisionally",
+      "evidence": [
+        "E05",
+        "E06"
+      ],
+      "status": "pass"
+    },
+    {
+      "label": "Physical count cross-check",
+      "actual": 121000,
+      "expected": 112000,
+      "difference": 9000,
+      "formula": "€121k usable per count vs €112k net movements. Investigate difference before final close.",
+      "evidence": [
+        "E05",
+        "E06"
+      ],
+      "status": "open"
+    },
+    {
+      "label": "Supplier payable",
+      "actual": 126000,
+      "expected": 126000,
+      "difference": 0,
+      "formula": "€45k + 459 − 378 = €126k",
+      "evidence": [
+        "E02",
+        "E06"
+      ],
+      "status": "pass"
+    },
+    {
+      "label": "Payroll payable",
+      "actual": 32000,
+      "expected": 32000,
+      "difference": 0,
+      "formula": "€15k + 248 − 231 = €32k",
+      "evidence": [
+        "E02",
+        "E07"
+      ],
+      "status": "pass"
+    },
+    {
+      "label": "PPE cost",
+      "actual": 260000,
+      "expected": 260000,
+      "difference": 0,
+      "formula": "€180k + 60 + 20 = €260k",
+      "evidence": [
+        "E06",
+        "E08"
+      ],
+      "status": "pass"
+    },
+    {
+      "label": "Accumulated depreciation",
+      "actual": 69000,
+      "expected": 69000,
+      "difference": 0,
+      "formula": "€45k + 24 = €69k",
+      "evidence": [
+        "E08"
+      ],
+      "status": "pass"
+    },
+    {
+      "label": "Bank principal",
+      "actual": 131000,
+      "expected": 131000,
+      "difference": 0,
+      "formula": "€100k + 50 − 19 = €131k",
+      "evidence": [
+        "E02",
+        "E09",
+        "E11"
+      ],
+      "status": "pass"
+    },
+    {
+      "label": "Accrued interest",
+      "actual": 2000,
+      "expected": 2000,
+      "difference": 0,
+      "formula": "€12k incurred − €10k paid = €2k",
+      "evidence": [
+        "E02",
+        "E09",
+        "E11"
+      ],
+      "status": "pass"
+    },
+    {
+      "label": "Equity",
+      "actual": 125000,
+      "expected": 125000,
+      "difference": 0,
+      "formula": "€170k + 65 − 110 = €125k",
+      "evidence": [
+        "E02",
+        "E03",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E11"
+      ],
+      "status": "pass"
+    },
+    {
+      "label": "Management profit bridge",
+      "actual": 65000,
+      "expected": 65000,
+      "difference": 0,
+      "formula": "€312k − 90 deposits − 50 debt income − 33 additional direct/payroll costs on the closest comparable basis − 74 other costs = €65k. €653k corrected materials and all payroll vs €620k claimed. €242k remaining costs vs €168k claimed.",
+      "evidence": [
+        "E01",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E11"
+      ],
+      "status": "pass"
+    }
+  ],
+  "uncertainties": [
+    {
+      "title": "€9,000 inventory count discrepancy",
+      "severity": "high",
+      "evidence": [
+        "E05",
+        "E06"
+      ],
+      "description": "€121k usable count exceeds the €112k supported movement balance. Recount and tie opening stock, goods receipts and issued materials to item records. If the count is verified and the difference is entirely an overstatement of current materials consumption, COGS becomes €396k, inventory €121k and profit and equity each increase €9k. Cash stays €60k. Other root causes can change that journal."
+    },
+    {
+      "title": "Insurance support missing",
+      "severity": "high",
+      "evidence": [
+        "E00",
+        "E02",
+        "E05",
+        "E08"
+      ],
+      "description": "The file set contains no premium, coverage dates or opening prepaid ledger. The base statements carry no quantified adjustment. For a confirmed opening prepayment, each €1 of period consumption reduces prepaid assets, profit and equity by €1 with no period cash effect. Obtain the policy, invoice, payment and opening trial balance before certifying."
+    },
+    {
+      "title": "Claim range and disposal quote",
+      "severity": "medium",
+      "evidence": [
+        "E05",
+        "E09",
+        "E11"
+      ],
+      "description": "Employee claim €20k–€30k, base €25k. Profit is €60k–€70k and equity €120k–€130k on claim sensitivity alone. The €2k stock removal quote is a forecast outflow. If a separate reporting-date obligation is evidenced, book a €2k provision and expense (profit €63k, liabilities €408k, equity €123k, cash unchanged at 31 August)."
+    },
+    {
+      "title": "Receivables and timing of cash",
+      "severity": "medium",
+      "evidence": [
+        "E03",
+        "E04",
+        "E11"
+      ],
+      "description": "€168k net still needs collection. R-17 is fully impaired. Obtain debtor confirmations, aging and platform statements before assuming the rest is collectible on time. Every further €1 of impairment reduces profit, assets and equity by €1, with no posting-date cash effect."
+    },
+    {
+      "title": "Debt maturity, payroll cut-off and depreciation",
+      "severity": "medium",
+      "evidence": [
+        "E02",
+        "E07",
+        "E08",
+        "E09",
+        "E11"
+      ],
+      "description": "Obtain maturity/covenant terms, payroll registers by month and the fixed-asset depreciation workpaper. The January–August payroll allocation by month and depreciation by asset cannot be independently quantified from supplied records."
+    },
+    {
+      "title": "Opening ledger completeness",
+      "severity": "medium",
+      "evidence": [
+        "E02",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09"
+      ],
+      "description": "Opening AR €35k and supplier payables €45k are inferred, and opening equity €170k is the residual of identified opening accounts. Obtain the opening trial balance and confirm no legacy balance, lease or restriction omitted by the case packet."
+    }
+  ],
+  "boardRecommendation": {
+    "headline": "Continue the core business under cash controls. Hold valuation and earn-out approval.",
+    "rationale": "Reconstructed profit is €65k on €960k delivered revenue. Operating cash was €139k, including €90k of September advances. Equipment absorbed €80k and financing used €79k net, leaving €60k cash. This supports a controlled continuation while the close items are resolved.",
+    "liquidity": "Current assets are €340k. Identified obligations before loan principal total €275k, treating the claim as a near-term stress item. Working capital is €65k before current loan principal and could fall to −€66k if all €131k were current. €60k cash covers about 22% of the €275k. Equity of €125k indicates book solvency on supplied balances, while payment capacity depends on collection, debt maturity and September delivery costs.",
+    "actions": [
+      "Freeze owner cards today, secure bank access and require two approvals for payments. Preserve records and investigate management override and duplicate entries.",
+      "Set up a weekly rolling 13-week cash forecast. Map September deposit fulfillment, supplier due dates, wage and debt payments and the legal and disposal sensitivities.",
+      "Ring-fence delivery capacity for September bookings and post deposits to contract liabilities. Recognize revenue only upon performance.",
+      "Confirm aged trade and platform balances. Block new unsecured credit for insolvent or high-risk customers and negotiate supplier payment terms.",
+      "Recount and quarantine damaged stock. Obtain the opening ledger, insurance policy, depreciation workpaper and debt maturity schedule. Clear the inventory difference and obtain sign-off before valuation."
+    ],
+    "continuation": "Prioritize Finally Single and contracted events with positive expected cash contribution. Review Never Call Back margins, platform collections and credit terms before expanding it.",
+    "valuation": "Exclude the €312k management number from the earn-out. Require an agreed close, defined earn-out accounting and independent sign-off.",
+    "evidence": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E09",
+      "E10",
+      "E11"
+    ]
+  },
+  "effectConvention": "Effects are in euros and use a decision-specific basis stated in the certification. Cash effects refer to the underlying transaction only where that basis includes it. Reclassifications preserve bank cash. Effects overlap and should never be summed. The assets effect is the total-assets movement for the stated basis."
+}
